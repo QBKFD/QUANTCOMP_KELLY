@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#f97316"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs>
+<rect width="1200" height="300" rx="18" fill="url(#g)"/>
+<g opacity="0.18" stroke="#94a3b8"><path d="M0 75H1200M0 150H1200M0 225H1200"/></g>
+<path d="M60 230 L120 228 L170 236 L220 215 L260 222 L310 200 L350 210 L400 190 L440 196 L480 170 L520 182 L560 150 L600 160 L640 120 L680 132 L720 95 L760 108 L800 70 L840 82 L880 50" fill="none" stroke="url(#l)" stroke-width="5" stroke-linecap="round"/>
+<path d="M60 230 L120 232 L170 238 L220 228 L260 236 L310 226 L350 232 L400 222 L440 230 L480 214 L520 222 L560 206 L600 214 L640 196 L680 204 L720 186 L760 192 L800 176 L840 182 L880 164" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+<text x="600" y="120" fill="#f8fafc" font-size="64" font-weight="800" text-anchor="start">Kelly Survival</text>
+<text x="602" y="165" fill="#cbd5e1" font-size="24">a bot-only betting competition engine</text>
+<text x="602" y="205" fill="#fdba74" font-size="20" font-family="Consolas,monospace">f* = p - (1 - p) / b   ·   hidden p   ·   500 rounds</text>
+</svg>
