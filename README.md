@@ -58,11 +58,28 @@ path never decides a ranking.
 | **Seed security** | 128-bit secret master seeds. Practice and secret paths come from the same code, so practice is honest, but past outcomes cannot be used to predict future paths. |
 | **Reference ladder** | A ladder of baseline bots in tiers plus a house boss. A calibration checks that every tier beats the one below with confidence intervals apart. |
 | **Red teaming** | Independent teams built bots against the starter kit to try to beat the house. Their results set the difficulty of v2. |
+| **LLM red teaming** | LLM-driven bots played as competitors, and the platform's LLM-facing parts were attacked with prompt injection and jailbreaks. See below. |
 | **Replays + viewer** | Every path writes a full replay. A single-file HTML viewer plays them back. |
 | **Starter kit** | What participants download: runner, local scorer, example bots and practice paths. A test checks it against a file allowlist so nothing secret ships. |
 
 <p align="center"><img src="assets/viewer.png" alt="Replay viewer" width="95%"></p>
 <p align="center"><sub>The replay viewer. On practice paths it can reveal the hidden p and signal reliability.</sub></p>
+
+## LLM red teaming
+
+Two angles, both run through the same sandbox and scoring as every other bot.
+
+**LLMs as competitors.** Bots driven by large language models played the game and were scored
+against the oracle like any submission. Kelly Survival is a clean test of risk reasoning: a model has
+to estimate a hidden, drifting probability from noisy signals, decide whether the paid signal is worth
+buying, and size bets without ruin. Regret against the oracle shows where models size well and where
+they overbet, chase regime changes or ignore the bookmaker.
+
+**Red-teaming the LLM features.** Anything on the platform that puts an LLM in the loop was tested
+for prompt injection and jailbreaks that arrive through what participants control: submitted code,
+comments, bot names and output strings. The goal: a submission must never be able to steer an LLM
+into leaking seeds or engine parameters, changing a score or bypassing the rules. Every finding
+became a regression case.
 
 ## Engineering rules I kept
 
@@ -89,8 +106,8 @@ Python 3.12 · uv · NumPy · SciPy · Docker · pytest + Hypothesis · mypy (st
 
 ## What is not here, on purpose
 
-The engine parameters, the house boss, the oracle, the calibration reports and the red team bots
-stay private. Publishing them would give an edge to anyone playing the game.
+The engine parameters, the house boss, the oracle, the calibration reports, the red team bots and
+the LLM attack prompts stay private. Publishing them would give an edge to anyone playing the game.
 
 ---
 
