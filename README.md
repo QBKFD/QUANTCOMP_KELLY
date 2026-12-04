@@ -21,11 +21,11 @@
 A bot starts with **$1,000** and plays **500 rounds** on a biased coin. Each round it chooses what
 fraction of its bankroll to bet.
 
-- 🎲 The win probability **p is hidden**. It drifts, and sometimes it jumps to a new regime.
-- 📡 Each round comes with a **noisy signal**. Its reliability is hidden too.
-- 📈 A **bookmaker posts odds** that follow p with a lag and a bias.
-- 💰 A **second, better signal can be bought** before betting, at a price.
-- ☠️ Fall below $10 and you are **ruined**.
+- The win probability **p is hidden**. It drifts, and sometimes it jumps to a new regime.
+- Each round comes with a **noisy signal**. Its reliability is hidden too.
+- A **bookmaker posts odds** that follow p with a lag and a bias.
+- A **second, better signal can be bought** before betting, at a price.
+- Fall below $10 and you are **ruined**.
 
 Nobody plays by hand. Teams submit code and the platform scores it.
 
