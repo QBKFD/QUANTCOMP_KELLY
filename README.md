@@ -109,7 +109,4 @@ Python 3.12 · uv · NumPy · SciPy · Docker · pytest + Hypothesis · mypy (st
 The engine parameters, the house boss, the oracle, the calibration reports, the red team bots and
 the LLM attack prompts stay private. Publishing them would give an edge to anyone playing the game.
 
----
 
-<p align="center">Built by <b>Jakub Waszczak</b> as part of my work at Sophron R&amp;D Quantitative Algorithms.<br>
-Part of <a href="https://quantcompetitions.com">quantcompetitions.com</a>. See also <a href="https://github.com/QBKFD/QUANTCOMP_CHESS">Blind Chess Arena</a>.</p>
